@@ -18,6 +18,16 @@
       "window_drag": true
     },
     {
+      "id": "strip",
+      "type": "block",
+      "content": {
+        "mod": "rune-strip"
+      },
+      "size": {
+        "px": 36
+      }
+    },
+    {
       "id": "body",
       "type": "row",
       "gap": 8,
